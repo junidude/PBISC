@@ -60,11 +60,11 @@ Measured and PBISC-generated profiles together covered **217 acute blood draws f
 <a href="docs/figures/clinical-associations.png">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/figures/clinical-associations-mobile.png">
-    <img src="docs/figures/clinical-associations.png" alt="Figure 6c,d. Forest plots show associations with WHO grade at the draw and with mortality at the first draw, separately for measured profiles, PBISC-generated profiles and their combination.">
+    <img src="docs/figures/clinical-associations.png" alt="Figure 6i,j. Forest plots show associations with WHO grade at the draw and with mortality at the first draw, separately for measured profiles, PBISC-generated profiles and their combination.">
   </picture>
 </a>
 
-*Figure 6c,d* · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
+*Figure 6i,j* · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
 
 In four independent single-cell cohorts, draw-day severity likewise tracked more dividing antibody-secreting cells and haematopoietic stem and progenitor cells and fewer MAIT, CD56-bright NK, γδ T and central-memory CD8 T cells. The first-draw mortality associations of the cytotoxic T-cell and NK fractions were not replicated externally (pooled AUC 0.41 and 0.48). With 11 deaths, the mortality results are exploratory.
 
