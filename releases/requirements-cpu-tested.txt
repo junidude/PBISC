@@ -1,0 +1,18 @@
+# Install PyTorch CPU wheels first using https://download.pytorch.org/whl/cpu.
+# Direct and key runtime versions from release CPU validation.
+torch==2.9.0
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.16.3
+pyarrow==22.0.0
+safetensors==0.7.0
+huggingface-hub==0.36.0
+zarr==3.1.5
+tqdm==4.67.3
+pytest==9.0.2
+numcodecs==0.16.5
+fsspec==2026.2.0
+packaging==25.0
+filelock==3.19.1
+requests==2.32.5
+typing-extensions==4.15.0

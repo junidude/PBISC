@@ -1,0 +1,22 @@
+{
+  "2k": {
+    "n_genes": 2000,
+    "config": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/plans/floor01_campaign_20260923/configs/2k_1x.json",
+    "config_sha256": "4126f2d70c0fd8300cd1083c4b1e3b0736fcb6cd71bb4b5c07f076174b440ae7"
+  },
+  "3k": {
+    "n_genes": 3000,
+    "config": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/plans/floor01_campaign_20260923/configs/3k_1x.json",
+    "config_sha256": "a657f884b950151baeea56ec3eade6615160da829aa41bc1a9045576613850cf"
+  },
+  "6k": {
+    "n_genes": 6000,
+    "config": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/plans/floor01_campaign_20260923/configs/6k_1x.json",
+    "config_sha256": "0a8e9a0ce0b82d136d3e439cbca6d6d61ed7f6b8a8f935cedd69d8c65fb15abd"
+  },
+  "p15k": {
+    "n_genes": 15114,
+    "config": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/plans/floor01_campaign_20260923/configs/p15k_1x.json",
+    "config_sha256": "3e020261d15f330bdf312b3a7737b9d73412fbb60da240497af89c80c35799f9"
+  }
+}

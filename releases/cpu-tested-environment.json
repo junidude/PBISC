@@ -1,0 +1,28 @@
+{
+  "python": "3.12.12 | packaged by conda-forge | (main, Oct 22 2025, 23:16:53) [GCC 14.3.0]",
+  "platform": "Linux-6.14.0-1015-nvidia-aarch64-with-glibc2.39",
+  "machine": "aarch64",
+  "packages": {
+    "torch": "2.9.0+cu130",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "pyarrow": "22.0.0",
+    "safetensors": "0.7.0",
+    "huggingface-hub": "0.36.0",
+    "zarr": "3.1.5",
+    "tqdm": "4.67.3",
+    "pytest": "9.0.2",
+    "numcodecs": "0.16.5",
+    "fsspec": "2026.2.0",
+    "packaging": "25.0",
+    "filelock": "3.19.1",
+    "requests": "2.32.5",
+    "typing-extensions": "4.15.0"
+  },
+  "scope": "release CPU validation environment; original GPU training used b2sc PyTorch 2.12.0.dev20260306+cu128",
+  "torch_runtime": {
+    "version": "2.9.0+cpu",
+    "compiled_cuda": null
+  }
+}

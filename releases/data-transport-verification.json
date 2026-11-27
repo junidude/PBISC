@@ -1,0 +1,6 @@
+{
+  "schema_version": "pbisc.dataset_release.v1",
+  "verified_assets": 1346,
+  "release_sha256": "b270c501d3f444b233e016a536fb17e59c29b359f9ae00684ced70a5d1eff02b",
+  "scope": "transport bytes only; no biological or redistribution-rights assessment"
+}

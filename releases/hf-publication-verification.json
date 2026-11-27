@@ -1,0 +1,193 @@
+{
+  "schema_version": "pbisc.hf_publication_verification.v1",
+  "status": "PASS",
+  "finished_utc": "2026-09-16T11:41:17.086990+00:00",
+  "source_verification_report_sha256": "191d95e0aa3c0fc7c173b6b8ae5767b40ea6a9e5e8f6673c3c529f2e93ec163c",
+  "implementation_commit": "6ebabadba57db47deb48fc77615c0c2139764e00",
+  "model": {
+    "repo_id": "junidude14/PBISC",
+    "revision": "1b8e6e796add3bbc02e79b8bbb64f3a4b2bac31f",
+    "tag": "diffusion-v1",
+    "variant": "paper-2k-e3-ema",
+    "visibility": {
+      "gated": "auto",
+      "private": false
+    },
+    "release_manifest_sha256": "48e3b751df009e78b52b6a4ba339c5ffc8ab334d7f8738b69ebd9f9c45374963",
+    "bundle_manifest_sha256": "1648ed3a28a56ae2af31a734a1e2961c37c2a5da0890cbe73840f08e904ffe6f",
+    "source_checkpoint_sha256": "12dc8d407c5ee5dfa2798286e90f80f6382b82bbd9fef438e9ea88b697593419"
+  },
+  "dataset": {
+    "repo_id": "junidude14/PBISC-data",
+    "revision": "a16bdca9ecc1db821481c3034e4c40cd6450b5b0",
+    "tag": "data-v1",
+    "private": true,
+    "release_manifest_sha256": "b270c501d3f444b233e016a536fb17e59c29b359f9ae00684ced70a5d1eff02b",
+    "remote_inventory": {
+      "assets": 1346,
+      "git_blob_matches": 0,
+      "git_blob_not_downloaded": 18,
+      "lfs_sha256_matches": 1328,
+      "size_matches": 1346
+    },
+    "downloaded_assets": {
+      "assets": 8,
+      "bytes": 332462325,
+      "git_blob_matches": 3,
+      "git_blob_not_downloaded": 0,
+      "lfs_sha256_matches": 5,
+      "size_matches": 8
+    },
+    "restored_numeric_parity": {
+      "checks": {
+        "data": {
+          "dtype": "int64",
+          "elements": 44171,
+          "equal": true
+        },
+        "indices": {
+          "dtype": "int32",
+          "elements": 44171,
+          "equal": true
+        },
+        "indptr": {
+          "dtype": "int64",
+          "elements": 65,
+          "equal": true
+        },
+        "measurement_mask": {
+          "dtype": "uint8",
+          "elements": 20097,
+          "equal": true
+        }
+      },
+      "rows": 64,
+      "shard_id": "001_A_collection_436154da-bcf1-4130-9c8b-120ff9a888_Perez_et_al._lupus_PBMC_cell-type-specific_molecular_genetic_associations_to_lup__4118e166-34f5-4c1f-9eed-c64b90a3dace__part_000__d9e017af0910"
+    }
+  },
+  "model_cpu_parity": {
+    "arrays": {
+      "active_logits": {
+        "dtype": "float32",
+        "exactly_equal": true,
+        "shape": [
+          2,
+          2000
+        ]
+      },
+      "active_mask": {
+        "dtype": "bool",
+        "exactly_equal": true,
+        "shape": [
+          2,
+          2000
+        ]
+      },
+      "bulk_index": {
+        "dtype": "int64",
+        "exactly_equal": true,
+        "shape": [
+          2
+        ]
+      },
+      "bulk_measurement_fraction": {
+        "dtype": "float32",
+        "exactly_equal": true,
+        "shape": [
+          1,
+          2000
+        ]
+      },
+      "cells_per_bulk": {
+        "dtype": "int64",
+        "exactly_equal": true,
+        "shape": [
+          1
+        ]
+      },
+      "gene_ids": {
+        "dtype": "<U15",
+        "exactly_equal": true,
+        "shape": [
+          2000
+        ]
+      },
+      "gene_measurement_coverage": {
+        "dtype": "float32",
+        "exactly_equal": true,
+        "shape": [
+          2000
+        ]
+      },
+      "gene_positions": {
+        "dtype": "int64",
+        "exactly_equal": true,
+        "shape": [
+          2000
+        ]
+      },
+      "gene_symbols": {
+        "dtype": "<U23",
+        "exactly_equal": true,
+        "shape": [
+          2000
+        ]
+      },
+      "generated_counts": {
+        "dtype": "float32",
+        "exactly_equal": true,
+        "shape": [
+          2,
+          2000
+        ]
+      },
+      "generated_log1p": {
+        "dtype": "float32",
+        "exactly_equal": true,
+        "shape": [
+          2,
+          2000
+        ]
+      },
+      "output_availability_mask": {
+        "dtype": "bool",
+        "exactly_equal": true,
+        "shape": [
+          1,
+          2000
+        ]
+      },
+      "recipe_k": {
+        "dtype": "int64",
+        "exactly_equal": true,
+        "shape": [
+          1
+        ]
+      },
+      "sample_ids": {
+        "dtype": "<U25",
+        "exactly_equal": true,
+        "shape": [
+          1
+        ]
+      },
+      "support_mask": {
+        "dtype": "bool",
+        "exactly_equal": true,
+        "shape": [
+          2,
+          2000
+        ]
+      }
+    },
+    "baseline_sha256": "124ae3190532bc77f3c2b37284f2a604ede2cb83465dc00cce4ddee6ea7f9221",
+    "batch_size": 2,
+    "cells": 2,
+    "conditions_sha256": "38e14adcc4028c5c6248f76b5b5d5ad702f13758ae4c7214d8c014ad9c594e7f",
+    "quality_claim": false,
+    "seed": 17,
+    "steps": 50
+  },
+  "gpu_used": false,
+  "scope": "Pinned remote artifact verification and synthetic implementation parity; no biological quality or redistribution-rights assessment"
+}

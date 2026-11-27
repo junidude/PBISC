@@ -1,0 +1,21 @@
+{
+  "dry_run": true,
+  "remote_changes": false,
+  "data_repo": "junidude14/PBISC-data",
+  "dataset_visibility": "private-required",
+  "assets": 1346,
+  "bytes": 111510563626,
+  "shards": 432,
+  "batch_size": 50,
+  "code_revision": "6ebabadba57db47deb48fc77615c0c2139764e00",
+  "order": [
+    "auth and privacy checks",
+    "preserve legacy model tag",
+    "dataset assets",
+    "dataset release.json and immutable tag",
+    "revision-bound model export",
+    "model assets",
+    "model release.json and immutable tag"
+  ],
+  "local_validation": "manifest completeness, paths, sizes; hashes checked before each new upload"
+}

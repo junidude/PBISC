@@ -1,0 +1,21 @@
+{
+  "schema": "pbisc.source_snapshots.v1",
+  "snapshots": [
+    {
+      "filename": "server1-source-20260916.tar.gz",
+      "sha256": "65256f8f802db44586f28cc1f0fad82ca11eda192086ca918915056b8d8156d3",
+      "bytes": 24871317,
+      "source_host": "spark-fa6b",
+      "file_count": 1843,
+      "scope": "source and configurations; excludes data, checkpoints, generated outputs"
+    },
+    {
+      "filename": "server2-source-20260916.tar.gz",
+      "sha256": "caf1e43c89780fb70d02e3ac38d6ed1a2b76b4880d4e8f1351d30366bb8b594d",
+      "bytes": 4198055,
+      "source_host": "spark-0110.local",
+      "file_count": 191,
+      "scope": "source and configurations; excludes data, checkpoints, generated outputs"
+    }
+  ]
+}

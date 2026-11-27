@@ -1,0 +1,13 @@
+{
+  "schema_version": "pbisc.release_training_profile.v1",
+  "trainer": "allcell",
+  "original_config": "../experiments/paper-2k-allcell.original.json",
+  "original_config_sha256": "56961f5a60b379799bda61991a7947c33fba6cbce8323b58d045bd384fdf38a9",
+  "paper_reference": {
+    "variant": "paper-2k-e3-ema",
+    "checkpoint_epoch": 3,
+    "weights": "ema",
+    "full_planned_schedule_epochs": 16
+  },
+  "usage": "pbisc train --config configs/training/paper-2k-allcell.json --dataset-root DATA --output-dir RUN --stop-after-epoch 3"
+}

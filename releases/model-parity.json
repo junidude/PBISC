@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "scope": "Real frozen E3 EMA checkpoint; independently imported original sampler vs installed wheel, 50 CPU DDIM steps, two synthetic cells",
+  "arrays": {
+    "generated_log1p": {
+      "shape": [
+        2,
+        2000
+      ],
+      "dtype": "float32",
+      "exactly_equal": true
+    },
+    "generated_counts": {
+      "shape": [
+        2,
+        2000
+      ],
+      "dtype": "float32",
+      "exactly_equal": true
+    },
+    "active_mask": {
+      "shape": [
+        2,
+        2000
+      ],
+      "dtype": "bool",
+      "exactly_equal": true
+    },
+    "support_mask": {
+      "shape": [
+        2,
+        2000
+      ],
+      "dtype": "bool",
+      "exactly_equal": true
+    },
+    "active_logits": {
+      "shape": [
+        2,
+        2000
+      ],
+      "dtype": "float32",
+      "exactly_equal": true
+    },
+    "bulk_index": {
+      "shape": [
+        2
+      ],
+      "dtype": "int64",
+      "exactly_equal": true
+    },
+    "sample_ids": {
+      "shape": [
+        1
+      ],
+      "dtype": "<U25",
+      "exactly_equal": true
+    },
+    "bulk_measurement_fraction": {
+      "shape": [
+        1,
+        2000
+      ],
+      "dtype": "float32",
+      "exactly_equal": true
+    },
+    "output_availability_mask": {
+      "shape": [
+        1,
+        2000
+      ],
+      "dtype": "bool",
+      "exactly_equal": true
+    },
+    "recipe_k": {
+      "shape": [
+        1
+      ],
+      "dtype": "int64",
+      "exactly_equal": true
+    },
+    "cells_per_bulk": {
+      "shape": [
+        1
+      ],
+      "dtype": "int64",
+      "exactly_equal": true
+    },
+    "gene_positions": {
+      "shape": [
+        2000
+      ],
+      "dtype": "int64",
+      "exactly_equal": true
+    },
+    "gene_ids": {
+      "shape": [
+        2000
+      ],
+      "dtype": "<U15",
+      "exactly_equal": true
+    },
+    "gene_symbols": {
+      "shape": [
+        2000
+      ],
+      "dtype": "<U23",
+      "exactly_equal": true
+    },
+    "gene_measurement_coverage": {
+      "shape": [
+        2000
+      ],
+      "dtype": "float32",
+      "exactly_equal": true
+    }
+  },
+  "gpu_used": false,
+  "quality_claim": false,
+  "torch": "2.9.0+cpu"
+}

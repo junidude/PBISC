@@ -1,0 +1,30 @@
+{
+  "schema": "pbisc.study-release.v1",
+  "date": "2026-11-23",
+  "dataset": {
+    "repo": "junidude14/PBISC-data",
+    "revision": "fe44af3987179da9c7ca429818341f1db82d3d78",
+    "path": "paper-data/2026-11-23",
+    "generated_matrices": 118,
+    "generated_rows_across_settings": 13077500
+  },
+  "model": {
+    "repo": "junidude14/PBISC",
+    "revision": "f9e173a6bf554436fd7932955c3af6987a283041",
+    "path": "methods-20261123",
+    "portable_bundles": 96,
+    "existing_checkpoint_roles": 47
+  },
+  "collaborator_code": {
+    "repo": "paperhwi/PBISC_scRNAseq",
+    "revision": "ca389cb46c151b17001404816b52343008471571"
+  },
+  "verified": {
+    "figure7_internal_tests": 86,
+    "supplementary_figure28_numeric_points": 72,
+    "supplementary_figure28_reproduced_pixels": true,
+    "pretraining_cpu_contract_tests": 10
+  },
+  "main_figures": 7,
+  "supplementary_figures": 28
+}

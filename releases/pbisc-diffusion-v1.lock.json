@@ -1,0 +1,56 @@
+{
+  "schema_version": "pbisc.release_lock.v1",
+  "release_id": "pbisc-diffusion-v1",
+  "package_version": "0.1.0",
+  "status": "published_and_remote_verified",
+  "implementation_commit": "6ebabadba57db47deb48fc77615c0c2139764e00",
+  "model": {
+    "repo_id": "junidude14/PBISC",
+    "revision": "1b8e6e796add3bbc02e79b8bbb64f3a4b2bac31f",
+    "variant": "paper-2k-e3-ema",
+    "selection_role": "frozen manuscript reference, not a cross-model performance winner",
+    "source_checkpoint_sha256": "12dc8d407c5ee5dfa2798286e90f80f6382b82bbd9fef438e9ea88b697593419",
+    "local_bundle_manifest_sha256": "3f5ed7c85307e9face77a916f21f0c865d9582a9f14dd88fba23264b5b8d0346",
+    "publishable": true,
+    "local_candidate_code_revision": "6ebabadba57db47deb48fc77615c0c2139764e00",
+    "release_status": "revision-bound",
+    "tag": "diffusion-v1",
+    "bundle_manifest_sha256": "1648ed3a28a56ae2af31a734a1e2961c37c2a5da0890cbe73840f08e904ffe6f",
+    "release_manifest_sha256": "48e3b751df009e78b52b6a4ba339c5ffc8ab334d7f8738b69ebd9f9c45374963",
+    "visibility": {
+      "gated": "auto",
+      "private": false
+    }
+  },
+  "dataset": {
+    "repo_id": "junidude14/PBISC-data",
+    "revision": "a16bdca9ecc1db821481c3034e4c40cd6450b5b0",
+    "intended_visibility": "private",
+    "corpus_fingerprint": "eeb609250457248225432b6df94573b26a8cad8ac743670b5ca43134fea7e007",
+    "n_shards": 432,
+    "n_cells": 41395184,
+    "n_input_genes": 20097,
+    "public_redistribution_rights": "unverified",
+    "release_manifest_sha256": "b270c501d3f444b233e016a536fb17e59c29b359f9ae00684ced70a5d1eff02b",
+    "transport_bytes": 111510563626,
+    "visibility": "private",
+    "tag": "data-v1"
+  },
+  "legacy": {
+    "github_tag": "legacy-pre-diffusion-20260916",
+    "github_commit": "27d6b951df99676731a9a3853c383b2d577b183d",
+    "hf_model_revision": "b1b84d60ea084bcd12fb14747d3dc485fb61ec53"
+  },
+  "validation": {
+    "integrated_cpu_tests": 159,
+    "model_parity": "exact array equality; original sampler vs installed wheel; 50 DDIM CPU steps, 2 synthetic cells",
+    "dataset_transport_assets_verified": 1346,
+    "restored_shard_numeric_check": "first 64 CSR rows and complete measurement mask",
+    "gpu_training_resume_tested": false,
+    "test_failures": 0,
+    "github_actions": "not installed: current OAuth credential lacks workflow scope; inactive template provided",
+    "hf_publication_verification": "PASS",
+    "hf_publication_receipt": "releases/hf-publication-verification.json",
+    "hf_verified_utc": "2026-09-16T11:41:17.086990+00:00"
+  }
+}

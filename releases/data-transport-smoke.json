@@ -1,0 +1,36 @@
+{
+  "scope": "Independent archive restore, first 64 CSR rows, full measurement mask, portable configuration only",
+  "shard_id": "001_A_collection_436154da-bcf1-4130-9c8b-120ff9a888_Perez_et_al._lupus_PBMC_cell-type-specific_molecular_genetic_associations_to_lup__4118e166-34f5-4c1f-9eed-c64b90a3dace__part_000__d9e017af0910",
+  "restored": {
+    "schema_version": "pbisc.dataset_restored.v1",
+    "release_sha256": "2f91ae47b7c9519dcc5990e89236aead16c3cd973c4d56417ad8acaa18264754",
+    "corpus_fingerprint": "eeb609250457248225432b6df94573b26a8cad8ac743670b5ca43134fea7e007",
+    "shards": [
+      "001_A_collection_436154da-bcf1-4130-9c8b-120ff9a888_Perez_et_al._lupus_PBMC_cell-type-specific_molecular_genetic_associations_to_lup__4118e166-34f5-4c1f-9eed-c64b90a3dace__part_000__d9e017af0910"
+    ],
+    "complete": false
+  },
+  "checks": {
+    "indptr": {
+      "equal": true,
+      "elements": 65
+    },
+    "measurement_mask": {
+      "equal": true,
+      "elements": 20097
+    },
+    "data": {
+      "equal": true,
+      "elements": 44171,
+      "dtype": "int64"
+    },
+    "indices": {
+      "equal": true,
+      "elements": 44171,
+      "dtype": "int32"
+    }
+  },
+  "trainer": "allcell",
+  "config_sha256_source": "56961f5a60b379799bda61991a7947c33fba6cbce8323b58d045bd384fdf38a9",
+  "gpu_or_training_executed": false
+}

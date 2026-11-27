@@ -1,0 +1,61 @@
+{
+  "schema_version": "pbisc.code_extraction.v1",
+  "files": {
+    "src/pbisc_sdd/__init__.py": {
+      "original_sha256": "46c7212b637e67f2b44b616fef47f964a284b576ba56c372f71463ce46ea24ee",
+      "release_sha256": "46c7212b637e67f2b44b616fef47f964a284b576ba56c372f71463ce46ea24ee",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/__init__.py"
+    },
+    "src/pbisc_sdd/data.py": {
+      "original_sha256": "2da81fc321d8d3a4b4c5dfb240d88f836e77c2f382ff8923e1c82f75915bef9b",
+      "release_sha256": "ffcb0c75945700754b45b3c9fac1a2e20d33370982b1e5c9637b6cff41194f24",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/data.py"
+    },
+    "src/pbisc_sdd/diffusion.py": {
+      "original_sha256": "ed97ca9fe56b9328da9ee455d4fbfc4b5102dfcf4f2364363bb715d19610429f",
+      "release_sha256": "ed97ca9fe56b9328da9ee455d4fbfc4b5102dfcf4f2364363bb715d19610429f",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/diffusion.py"
+    },
+    "src/pbisc_sdd/ema.py": {
+      "original_sha256": "dcc982725b7f94986b4b13b782c7a587b9efcf06d4fd444e9bf51bca051940c1",
+      "release_sha256": "dcc982725b7f94986b4b13b782c7a587b9efcf06d4fd444e9bf51bca051940c1",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/ema.py"
+    },
+    "src/pbisc_sdd/experiment.py": {
+      "original_sha256": "5e4f6169410fa165e5b1c39391ab731c38c32b7d3202618da326b2f82131e6de",
+      "release_sha256": "6c1bd201edffa7dc2dbd1de549cd8fc7c7dc2b3e90593a67b2ef090d4d39dbc9",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/experiment.py"
+    },
+    "src/pbisc_sdd/gene_selection.py": {
+      "original_sha256": "6818525e212b2192e40e7b9f5f879e29f644c17a099aa09a6ab2adb66f1b7e7d",
+      "release_sha256": "e8518f2a6c36d0691352c9e47a1725e025778e89e05061c3ad75044d42e2f785",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/gene_selection.py"
+    },
+    "src/pbisc_sdd/ladder_experiment.py": {
+      "original_sha256": "1870abfca465ccfa1f5d39fe95b97a2a8f0ef33cd9e5a1107ac45f1ec40502a0",
+      "release_sha256": "1870abfca465ccfa1f5d39fe95b97a2a8f0ef33cd9e5a1107ac45f1ec40502a0",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/ladder_experiment.py"
+    },
+    "src/pbisc_sdd/model.py": {
+      "original_sha256": "c3d725b97d003b9b2fb45d5061d5f7daffe89fd37147f9d53753b3ed2da77ffa",
+      "release_sha256": "c3d725b97d003b9b2fb45d5061d5f7daffe89fd37147f9d53753b3ed2da77ffa",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/model.py"
+    },
+    "src/pbisc_sdd/panel_ladder.py": {
+      "original_sha256": "45116a496e1f38247dfdaa3d306ab54aa28e13736754dbe9dd75eaa5dc7d518f",
+      "release_sha256": "ba91282ae22a13129e4e96c9ede40cb6a3fb4e74c3c94101c809ef63b561cfb8",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/panel_ladder.py"
+    },
+    "src/pbisc_sdd/proportion_hint.py": {
+      "original_sha256": "7a352d73728e78c9d262e29c35628d2437af0bc7743b88c077ba81d911dd2a52",
+      "release_sha256": "7a352d73728e78c9d262e29c35628d2437af0bc7743b88c077ba81d911dd2a52",
+      "original_source": "/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/src/pbisc_sdd/proportion_hint.py"
+    }
+  },
+  "unchanged_math_modules": [
+    "src/pbisc_sdd/model.py",
+    "src/pbisc_sdd/diffusion.py",
+    "src/pbisc_sdd/ema.py",
+    "src/pbisc_sdd/ladder_experiment.py"
+  ]
+}
