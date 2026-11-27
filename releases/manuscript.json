@@ -8,10 +8,11 @@
   },
   "dataset": {
     "repo": "junidude14/PBISC-data",
-    "revision": "0c6f607da4bacb05730ae2d13039195cfdfbb0d5",
+    "revision": "0096144c84d1043b9ddaae80a3157c8dcf1c8083",
     "path": "paper-data/2026-11-28",
     "tables": 131,
-    "generated_matrices": "paper-data/2026-11-23 (unchanged)"
+    "generated_matrices": "paper-data/2026-11-23 (unchanged)",
+    "revision_note": "Second commit of 28 November 2026: the dataset card describes the pretraining corpus and the reuse terms of its sources; source_accessions.csv lists only the studies of the manuscript."
   },
   "model": {
     "repo": "junidude14/PBISC",

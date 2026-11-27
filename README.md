@@ -2,7 +2,7 @@
 <p align="center"><strong>Generate single-cell expression profiles from bulk RNA sequencing</strong></p>
 <p align="center">
   <a href="https://huggingface.co/junidude14/PBISC">Model weights</a> ·
-  <a href="https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/figure_guide.md">Figure data</a> ·
+  <a href="https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/figure_guide.md">Figure data</a> ·
   <a href="#denoising-in-motion">Denoising</a> · <a href="#selected-results">Results</a> · <a href="#quickstart">Quickstart</a> · <a href="#workflows">Workflows</a>
 </p>
 
@@ -38,7 +38,7 @@ In the ImMicro cohort, each of 107 donors was held out once across five folds. T
   </picture>
 </a>
 
-*Figure 2g–j* · [Mixing scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/tables/paired_integration/immicro_ilisi_before_harmony.csv) · [Paired-cohort analysis](figures/paired.py)
+*Figure 2g–j* · [Mixing scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/tables/paired_integration/immicro_ilisi_before_harmony.csv) · [Paired-cohort analysis](figures/paired.py)
 
 ### Cell-type-specific disease signals from bulk RNA-seq
 
@@ -51,7 +51,7 @@ How well do generated cells preserve the expression changes seen between cases a
   </picture>
 </a>
 
-*Figure 4r–t* · [Disease-effect scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/tables/bulk_rare/DEG_FIDELITY_RECOMPUTED.csv) · [Bulk-only analysis](figures/bulk.py)
+*Figure 4r–t* · [Disease-effect scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/tables/bulk_rare/DEG_FIDELITY_RECOMPUTED.csv) · [Bulk-only analysis](figures/bulk.py)
 
 ### Immune-cell fractions and COVID-19 outcomes
 
@@ -64,7 +64,7 @@ Measured and PBISC-generated profiles together covered **217 acute blood draws f
   </picture>
 </a>
 
-*Figure 6i,j* · [All 43 fractions](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/tables/clinical/eskd_severity_and_first_draw_mortality_43_fractions.csv) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
+*Figure 6i,j* · [All 43 fractions](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/tables/clinical/eskd_severity_and_first_draw_mortality_43_fractions.csv) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
 
 In four independent single-cell cohorts, draw-day severity likewise tracked more dividing antibody-secreting cells and haematopoietic stem and progenitor cells and fewer MAIT, CD56-bright NK, γδ T and central-memory CD8 T cells. The first-draw mortality associations of the cytotoxic T-cell and NK fractions were not replicated externally (pooled AUC 0.41 and 0.48). With 11 deaths, the mortality results are exploratory.
 
