@@ -68,4 +68,4 @@ python lora/train.py --local-pretrained-base models/local-6k --bulk outputs/supp
 
 The exported directory identifies itself as `local-6k-1x-e16-ema` and records its own source checkpoint digest. Use the [inference guide](../inference/README.md) for condition preparation and the [LoRA guide](../lora/README.md) for paired input formats and dependencies.
 
-For the 7K, 8K and 10K panel and width experiments, see the [companion pretraining matrix runbook](https://github.com/junidude/PBISC-pretrain/blob/ed93db4e173893ee8c7ebbc38d54da81e1710f85/docs/MATRIX.md) (repository access required).
+For the 7K, 8K and 10K panel and width experiments, see the [companion pretraining matrix runbook](https://github.com/junidude/PBISC-pretrain/blob/ed93db4e173893ee8c7ebbc38d54da81e1710f85/docs/MATRIX.md).
