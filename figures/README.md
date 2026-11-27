@@ -24,7 +24,7 @@ Use any figure number from 1 through 7. The output directory contains one PDF pe
 | 6 | Figure 5 |
 | 7 | Figure 6 |
 
-Some panels were revised after that release. Two examples are the mixing score of Figure 2g, which the manuscript reports before Harmony integration, and the mortality analysis of Figure 6, which the manuscript reports at the first eligible draw. The manuscript and its Supplementary Data 2 give the final values.
+Some panels were revised after that release. Two examples are the mixing score of Figure 2g, which the manuscript reports before Harmony integration, and the mortality analysis of Figure 6, which the manuscript reports at the first eligible draw. The tables of the revised panels are in the [data release of 28 November 2026](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/figure_guide.md), which uses the figure numbers of the manuscript.
 
 ## Coverage by panel
 

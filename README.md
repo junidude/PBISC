@@ -2,7 +2,7 @@
 <p align="center"><strong>Generate single-cell expression profiles from bulk RNA sequencing</strong></p>
 <p align="center">
   <a href="https://huggingface.co/junidude14/PBISC">Model weights</a> ·
-  <a href="https://huggingface.co/datasets/junidude14/PBISC-data/blob/9ce6661e265f63fe48101b52d773dae4a76ba52d/paper-data/2026-11-23/figure_guide.md">Figure data</a> ·
+  <a href="https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/figure_guide.md">Figure data</a> ·
   <a href="#denoising-in-motion">Denoising</a> · <a href="#selected-results">Results</a> · <a href="#quickstart">Quickstart</a> · <a href="#workflows">Workflows</a>
 </p>
 
@@ -38,7 +38,7 @@ In the ImMicro cohort, each of 107 donors was held out once across five folds. T
   </picture>
 </a>
 
-*Figure 2g–j* · [Paired-cohort analysis](figures/paired.py)
+*Figure 2g–j* · [Mixing scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/tables/paired_integration/immicro_ilisi_before_harmony.csv) · [Paired-cohort analysis](figures/paired.py)
 
 ### Cell-type-specific disease signals from bulk RNA-seq
 
@@ -51,7 +51,7 @@ How well do generated cells preserve the expression changes seen between cases a
   </picture>
 </a>
 
-*Figure 4r–t* · [Disease-effect scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/fe44af3987179da9c7ca429818341f1db82d3d78/paper-data/2026-11-23/tables/bulk_rare/DEG_FIDELITY_RECOMPUTED.csv) · [Bulk-only analysis](figures/bulk.py)
+*Figure 4r–t* · [Disease-effect scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/tables/bulk_rare/DEG_FIDELITY_RECOMPUTED.csv) · [Bulk-only analysis](figures/bulk.py)
 
 ### Immune-cell fractions and COVID-19 outcomes
 
@@ -64,7 +64,7 @@ Measured and PBISC-generated profiles together covered **217 acute blood draws f
   </picture>
 </a>
 
-*Figure 6i,j* · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
+*Figure 6i,j* · [All 43 fractions](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0c6f607da4bacb05730ae2d13039195cfdfbb0d5/paper-data/2026-11-28/tables/clinical/eskd_severity_and_first_draw_mortality_43_fractions.csv) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
 
 In four independent single-cell cohorts, draw-day severity likewise tracked more dividing antibody-secreting cells and haematopoietic stem and progenitor cells and fewer MAIT, CD56-bright NK, γδ T and central-memory CD8 T cells. The first-draw mortality associations of the cytotoxic T-cell and NK fractions were not replicated externally (pooled AUC 0.41 and 0.48). With 11 deaths, the mortality results are exploratory.
 
@@ -78,7 +78,7 @@ hf auth login
 python inference/sample.py --example --output outputs/example.npz
 ```
 
-For your own data, start with a bulk count table and follow the [input preparation guide](inference/README.md). The clinical protocol generates 4,000 cells per sample in 50 DDIM steps. The [standalone inference wheel and example](https://huggingface.co/junidude14/PBISC/blob/f9e173a6bf554436fd7932955c3af6987a283041/methods-20261123/README.md) can also be used directly from Hugging Face.
+For your own data, start with a bulk count table and follow the [input preparation guide](inference/README.md). The clinical protocol generates 4,000 cells per sample in 50 DDIM steps. The [standalone inference wheel and example](https://huggingface.co/junidude14/PBISC/blob/0dcdf1e188a97620ad9451174ac8abcb072f8b43/methods-20261123/README.md) can also be used directly from Hugging Face.
 
 ## Workflows
 
@@ -96,4 +96,4 @@ python figures/build.py --figure all --output-dir outputs/figures
 
 The figure command works on CPU with public data. Its figure numbers are those of the data release of 23 November 2026. The [figure guide](figures/README.md) gives the corresponding manuscript figures and identifies which panels use released summary data and which require original coordinates or artwork.
 
-[Study release and pinned versions](releases/study.json) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq/tree/ca389cb46c151b17001404816b52343008471571) · [Software citation](CITATION.cff) · [Licensing](docs/LICENSING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Revisions for the submitted manuscript](releases/manuscript.json) · [Study release of 23 November](releases/study.json) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq/tree/ca389cb46c151b17001404816b52343008471571) · [Software citation](CITATION.cff) · [Licensing](docs/LICENSING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)

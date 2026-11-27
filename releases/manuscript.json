@@ -1,0 +1,28 @@
+{
+  "schema": "pbisc.manuscript-release.v1",
+  "date": "2026-11-28",
+  "figures": {
+    "main": 6,
+    "extended_data": 10,
+    "supplementary": 6
+  },
+  "dataset": {
+    "repo": "junidude14/PBISC-data",
+    "revision": "0c6f607da4bacb05730ae2d13039195cfdfbb0d5",
+    "path": "paper-data/2026-11-28",
+    "tables": 131,
+    "generated_matrices": "paper-data/2026-11-23 (unchanged)"
+  },
+  "model": {
+    "repo": "junidude14/PBISC",
+    "revision": "0dcdf1e188a97620ad9451174ac8abcb072f8b43",
+    "path": "methods-20261123"
+  },
+  "pretraining_code": {
+    "repo": "junidude/PBISC-pretrain"
+  },
+  "collaborator_code": {
+    "repo": "paperhwi/PBISC_scRNAseq"
+  },
+  "figure_builders": "figures/ rebuilds the panels of the data release of 23 November 2026 (releases/study.json); figures/README.md gives the figure-number correspondence"
+}
