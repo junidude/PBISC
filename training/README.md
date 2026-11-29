@@ -1,4 +1,4 @@
-# Pretrain the 6K PBISC model
+# Pretrain the 6K PBiSC model
 
 This workflow trains the base model used for the paired and bulk-only clinical analyses. The original run used 6,000 output genes, a 512-dimensional conditioning representation, widths 1,024–1,024–512–256 in the descending trunk, a batch of 256, AdamW with learning rate 0.0002, BF16 and seed 20260627. All 16 schedule slots include within-sample pseudobulk recipes and explicit top-up cells. The completed reference reached 764,249 optimizer updates. A LoRA fit to a paired cohort is a separate step.
 

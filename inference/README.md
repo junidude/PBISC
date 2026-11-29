@@ -1,6 +1,6 @@
 # Generate single cells from bulk RNA-seq
 
-Start with the pretrained 6,000-gene PBISC model for a new bulk sample. For a study with paired references, [fit a LoRA model](../lora/README.md) first and use its merged bundle here. Sampling uses 50 DDIM steps, independent initial noise per cell, Bernoulli detection support, the assay availability mask and upward rounding of positive counts.
+Start with the pretrained 6,000-gene PBiSC model for a new bulk sample. For a study with paired references, [fit a LoRA model](../lora/README.md) first and use its merged bundle here. Sampling uses 50 DDIM steps, independent initial noise per cell, Bernoulli detection support, the assay availability mask and upward rounding of positive counts.
 
 ## Run the two-cell example on CPU
 

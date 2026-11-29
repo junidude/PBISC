@@ -1,14 +1,14 @@
-<h1 align="center">PBISC-Diffusion</h1>
+<h1 align="center">PBiSC-Diffusion</h1>
 <p align="center"><strong>Generate single-cell expression profiles from bulk RNA sequencing</strong></p>
 <p align="center">
   <a href="https://huggingface.co/junidude14/PBISC">Model weights</a> ·
-  <a href="https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/figure_guide.md">Figure data</a> ·
+  <a href="https://huggingface.co/datasets/junidude14/PBISC-data/blob/99e64f53ad10293e4676f0ff12adfcd2b14d4445/paper-data/2026-11-28/figure_guide.md">Figure data</a> ·
   <a href="#denoising-in-motion">Denoising</a> · <a href="#selected-results">Results</a> · <a href="#quickstart">Quickstart</a> · <a href="#workflows">Workflows</a>
 </p>
 
-[![Figure 1a. PBISC learns from single cells and their within-sample pseudobulks, adapts with paired references, and generates cells from a new bulk sample.](docs/figures/workflow.png)](docs/figures/workflow.png)
+[![Figure 1a. PBiSC learns from single cells and their within-sample pseudobulks, adapts with paired references, and generates cells from a new bulk sample.](docs/figures/workflow.png)](docs/figures/workflow.png)
 
-PBISC learns to generate an individual cell profile conditioned on the summed expression of cells from the same sample. Pretraining used **33.1 million cells from 22 datasets**. For each clinical cohort, we adapted the model using matched bulk and single-cell RNA-seq from **five reference donors**. Given a new bulk sample, the adapted model generates a population of cells with counts for 6,000 genes per cell.
+PBiSC learns to generate an individual cell profile conditioned on the summed expression of cells from the same sample. Pretraining used **33.1 million cells from 22 datasets**. For each clinical cohort, we adapted the model using matched bulk and single-cell RNA-seq from **five reference donors**. Given a new bulk sample, the adapted model generates a population of cells with counts for 6,000 genes per cell.
 
 ## Denoising in motion
 
@@ -29,7 +29,7 @@ The pseudobulk input stays fixed while **4,096 generated profiles** evolve over 
 
 ### Reconstruction in held-out donors
 
-In the ImMicro cohort, each of 107 donors was held out once across five folds. The plots show the first held-out fold (22 donors). Before Harmony integration, measured and generated cells mixed more closely with LoRA-adapted PBISC (**iLISI 1.34**) than with input calibration alone (1.07) or scSemiProfiler (1.00). On this scale, 1 indicates no mixing. Two disjoint groups of measured cells gave a reference value of 1.77. The UMAPs show measured and generated cells after Harmony integration.
+In the ImMicro cohort, each of 107 donors was held out once across five folds. The plots show the first held-out fold (22 donors). Before Harmony integration, measured and generated cells mixed more closely with LoRA-adapted PBiSC (**iLISI 1.34**) than with input calibration alone (1.07) or scSemiProfiler (1.00). On this scale, 1 indicates no mixing. Two disjoint groups of measured cells gave a reference value of 1.77. The UMAPs show measured and generated cells after Harmony integration.
 
 <a href="docs/figures/held-out-donors.png">
   <picture>
@@ -38,33 +38,33 @@ In the ImMicro cohort, each of 107 donors was held out once across five folds. T
   </picture>
 </a>
 
-*Figure 2g–j* · [Mixing scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/tables/paired_integration/immicro_ilisi_before_harmony.csv) · [Paired-cohort analysis](figures/paired.py)
+*Figure 2g–j* · [Mixing scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/99e64f53ad10293e4676f0ff12adfcd2b14d4445/paper-data/2026-11-28/tables/paired_integration/immicro_ilisi_before_harmony.csv) · [Paired-cohort analysis](figures/paired.py)
 
 ### Cell-type-specific disease signals from bulk RNA-seq
 
-How well do generated cells preserve the expression changes seen between cases and controls? Across T cells, B cells, monocytes and NK cells, correlations with measured log fold changes ranged from **0.52 to 0.73 in sepsis** and **0.29 to 0.48 in COVID-19** for PBISC. The corresponding ranges for scSemiProfiler were 0.15–0.21 and 0.06–0.31. These comparisons used separate groups of samples for the measured and generated profiles.
+How well do generated cells preserve the expression changes seen between cases and controls? Across T cells, B cells, monocytes and NK cells, correlations with measured log fold changes ranged from **0.52 to 0.73 in sepsis** and **0.29 to 0.48 in COVID-19** for PBiSC. The corresponding ranges for scSemiProfiler were 0.15–0.21 and 0.06–0.31. These comparisons used separate groups of samples for the measured and generated profiles.
 
 <a href="docs/figures/disease-expression.png">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/figures/disease-expression-mobile.png">
-    <img src="docs/figures/disease-expression.png" alt="Figure 4r–t. PBISC and scSemiProfiler are compared across four immune cell types in sepsis and COVID-19 by log fold-change correlation, recall of differentially expressed genes, and gene-ranking AUC.">
+    <img src="docs/figures/disease-expression.png" alt="Figure 4r–t. PBiSC and scSemiProfiler are compared across four immune cell types in sepsis and COVID-19 by log fold-change correlation, recall of differentially expressed genes, and gene-ranking AUC.">
   </picture>
 </a>
 
-*Figure 4r–t* · [Disease-effect scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/tables/bulk_rare/DEG_FIDELITY_RECOMPUTED.csv) · [Bulk-only analysis](figures/bulk.py)
+*Figure 4r–t* · [Disease-effect scores](https://huggingface.co/datasets/junidude14/PBISC-data/blob/99e64f53ad10293e4676f0ff12adfcd2b14d4445/paper-data/2026-11-28/tables/bulk_rare/DEG_FIDELITY_RECOMPUTED.csv) · [Bulk-only analysis](figures/bulk.py)
 
 ### Immune-cell fractions and COVID-19 outcomes
 
-Measured and PBISC-generated profiles together covered **217 acute blood draws from 66 patients receiving haemodialysis** (138 measured and 79 generated draws). In the combined cohort, **18 of 43 cell fractions** were associated with WHO severity on the day of the draw (BH *q* < 0.05), twice the nine found in measured profiles alone. Severity accompanied more dividing antibody-secreting cells, haematopoietic stem and progenitor cells and C1-expressing CD16 monocytes, and fewer γδ T and central-memory CD8 T cells. At the first eligible draw, CD8 cytotoxic T-cell and NK fractions were lower in patients who died (AUC 0.21 and 0.22; both *q* = 0.070).
+Measured and PBiSC-generated profiles together covered **217 acute blood draws from 66 patients receiving haemodialysis** (138 measured and 79 generated draws). In the combined cohort, **18 of 43 cell fractions** were associated with WHO severity on the day of the draw (BH *q* < 0.05), twice the nine found in measured profiles alone. Severity accompanied more dividing antibody-secreting cells, haematopoietic stem and progenitor cells and C1-expressing CD16 monocytes, and fewer γδ T and central-memory CD8 T cells. At the first eligible draw, CD8 cytotoxic T-cell and NK fractions were lower in patients who died (AUC 0.21 and 0.22; both *q* = 0.070).
 
 <a href="docs/figures/clinical-associations.png">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/figures/clinical-associations-mobile.png">
-    <img src="docs/figures/clinical-associations.png" alt="Figure 6i,j. Forest plots show associations with WHO grade at the draw and with mortality at the first draw, separately for measured profiles, PBISC-generated profiles and their combination.">
+    <img src="docs/figures/clinical-associations.png" alt="Figure 6i,j. Forest plots show associations with WHO grade at the draw and with mortality at the first draw, separately for measured profiles, PBiSC-generated profiles and their combination.">
   </picture>
 </a>
 
-*Figure 6i,j* · [All 43 fractions](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/tables/clinical/eskd_severity_and_first_draw_mortality_43_fractions.csv) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
+*Figure 6i,j* · [All 43 fractions](https://huggingface.co/datasets/junidude14/PBISC-data/blob/99e64f53ad10293e4676f0ff12adfcd2b14d4445/paper-data/2026-11-28/tables/clinical/eskd_severity_and_first_draw_mortality_43_fractions.csv) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq)
 
 In four independent single-cell cohorts, draw-day severity likewise tracked more dividing antibody-secreting cells and haematopoietic stem and progenitor cells and fewer MAIT, CD56-bright NK, γδ T and central-memory CD8 T cells. The first-draw mortality associations of the cytotoxic T-cell and NK fractions were not replicated externally (pooled AUC 0.41 and 0.48). With 11 deaths, the mortality results are exploratory.
 
@@ -78,13 +78,13 @@ hf auth login
 python inference/sample.py --example --output outputs/example.npz
 ```
 
-For your own data, start with a bulk count table and follow the [input preparation guide](inference/README.md). The clinical protocol generates 4,000 cells per sample in 50 DDIM steps. The [standalone inference wheel and example](https://huggingface.co/junidude14/PBISC/blob/0dcdf1e188a97620ad9451174ac8abcb072f8b43/methods-20261123/README.md) can also be used directly from Hugging Face.
+For your own data, start with a bulk count table and follow the [input preparation guide](inference/README.md). The clinical protocol generates 4,000 cells per sample in 50 DDIM steps. The [standalone inference wheel and example](https://huggingface.co/junidude14/PBISC/blob/3b8856751f7a70c4f3b627e677c84af0e4ea4c8b/methods-20261123/README.md) can also be used directly from Hugging Face.
 
 ## Workflows
 
 | Task | Start here |
 | --- | --- |
-| [Pretrain PBISC](training/README.md) | Restore and verify the pinned corpus, train the 6K model, resume a checkpoint, or export the EMA weights. |
+| [Pretrain PBiSC](training/README.md) | Restore and verify the pinned corpus, train the 6K model, resume a checkpoint, or export the EMA weights. |
 | [Fit a LoRA adapter](lora/README.md) | Adapt the model to your cohort using matched bulk and raw single-cell counts. The paper settings use rank 16, α 16 and 3,000 updates. |
 | [Generate single cells](inference/README.md) | Supply a new bulk count table and choose the pretrained model or a cohort-adapted model. |
 | [Rebuild the figures](figures/README.md) | Download the numerical source tables from Hugging Face and render the main-figure panels of the data release of 23 November 2026. |

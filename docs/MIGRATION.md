@@ -17,7 +17,7 @@ produce this release.
 this release to preserve checkpoint keys and isolate packaging changes from
 mathematical changes. Original effective configurations are retained alongside
 portable training profiles. The original upstream `reference_commit` is not a
-PBISC code revision; release provenance records both separately.
+PBiSC code revision; release provenance records both separately.
 
 The historical HF CVAE/refiner snapshot is revision
 `b1b84d60ea084bcd12fb14747d3dc485fb61ec53`. Historical checkpoint paths remain

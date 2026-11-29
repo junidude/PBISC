@@ -1,8 +1,8 @@
-# Fine-tune PBISC on paired reference samples
+# Fine-tune PBiSC on paired reference samples
 
 Start with the 6,000-gene pretrained weights and one measured bulk RNA-seq profile paired with raw single-cell RNA-seq counts from the same support sample. Training updates the denoiser’s low-rank matrices. The resulting model generates cells from a **new bulk sample** using the same inference command as the pretrained model.
 
-From the repository root, install PBISC and the single-cell reader with `python -m pip install -e '.[lora]'`. The pretrained model download uses the pinned revision of `junidude14/PBISC` and requires Hugging Face access. `--model /path/to/variants/methods-6k-1x-e16-ema` uses the downloaded bundle directly.
+From the repository root, install PBiSC and the single-cell reader with `python -m pip install -e '.[lora]'`. The pretrained model download uses the pinned revision of `junidude14/PBISC` and requires Hugging Face access. `--model /path/to/variants/methods-6k-1x-e16-ema` uses the downloaded bundle directly.
 
 ## Train with your own pairs
 

@@ -8,16 +8,17 @@
   },
   "dataset": {
     "repo": "junidude14/PBISC-data",
-    "revision": "0096144c84d1043b9ddaae80a3157c8dcf1c8083",
+    "revision": "99e64f53ad10293e4676f0ff12adfcd2b14d4445",
     "path": "paper-data/2026-11-28",
     "tables": 131,
     "generated_matrices": "paper-data/2026-11-23 (unchanged)",
-    "revision_note": "Second commit of 28 November 2026: the dataset card describes the pretraining corpus and the reuse terms of its sources; source_accessions.csv lists only the studies of the manuscript."
+    "revision_note": "Revision of 29 November 2026: the guides spell the method name PBiSC. No table changed since revision 0096144c84d1043b9ddaae80a3157c8dcf1c8083 (28 November 2026), whose card describes the pretraining corpus and whose source_accessions.csv lists only the studies of the manuscript."
   },
   "model": {
     "repo": "junidude14/PBISC",
-    "revision": "0dcdf1e188a97620ad9451174ac8abcb072f8b43",
-    "path": "methods-20261123"
+    "revision": "3b8856751f7a70c4f3b627e677c84af0e4ea4c8b",
+    "path": "methods-20261123",
+    "revision_note": "Revision of 29 November 2026: the guides spell the method name PBiSC. No model file changed since revision 0dcdf1e188a97620ad9451174ac8abcb072f8b43."
   },
   "pretraining_code": {
     "repo": "junidude/PBISC-pretrain"

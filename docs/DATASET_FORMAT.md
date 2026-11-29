@@ -1,6 +1,6 @@
-# PBISC training dataset transport
+# PBiSC training dataset transport
 
-PBISC preserves the existing E2 corpus and its exact row/gene order, sparse values,
+PBiSC preserves the existing E2 corpus and its exact row/gene order, sparse values,
 measurement masks, donor splits, sample pool `row_indices`, uint64 recipe seeds,
 and explicit All-K top-up coordinates. It does not reinterpret fractional values
 as raw integer counts or infer donor identity across studies.
@@ -39,7 +39,7 @@ not requirements to recreate a server's directory layout.
 
 ## Inventory and export
 
-Install PBISC's training/data dependencies first. Set the paths to the existing
+Install PBiSC's training/data dependencies first. Set the paths to the existing
 strict source, E2 index, base corpus, and top-up folder:
 
 ```bash

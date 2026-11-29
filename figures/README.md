@@ -24,7 +24,7 @@ Use any figure number from 1 through 7. The output directory contains one PDF pe
 | 6 | Figure 5 |
 | 7 | Figure 6 |
 
-Some panels were revised after that release. Two examples are the mixing score of Figure 2g, which the manuscript reports before Harmony integration, and the mortality analysis of Figure 6, which the manuscript reports at the first eligible draw. The tables of the revised panels are in the [data release of 28 November 2026](https://huggingface.co/datasets/junidude14/PBISC-data/blob/0096144c84d1043b9ddaae80a3157c8dcf1c8083/paper-data/2026-11-28/figure_guide.md), which uses the figure numbers of the manuscript.
+Some panels were revised after that release. Two examples are the mixing score of Figure 2g, which the manuscript reports before Harmony integration, and the mortality analysis of Figure 6, which the manuscript reports at the first eligible draw. The tables of the revised panels are in the [data release of 28 November 2026](https://huggingface.co/datasets/junidude14/PBISC-data/blob/99e64f53ad10293e4676f0ff12adfcd2b14d4445/paper-data/2026-11-28/figure_guide.md), which uses the figure numbers of the manuscript.
 
 ## Coverage by panel
 
@@ -49,7 +49,7 @@ Some panels were revised after that release. Two examples are the mixing score o
 | 5 | j–l | Six-type donor-balanced composition across conditions and pre-PCA source mixing. |
 | 5 | m | Original within-condition donor marks are omitted. |
 | 5 | n, o | All 42 programme effects and intervals across the three sources. Figure5-no.pptx contains the native 178-shape data row, including the paper's significance markings. |
-| 5 | p, q | T- and B-cell gene tests by cohort and source (Real and PBISC). Colored points use the released DEG flag. The original selective gene annotations are omitted. |
+| 5 | p, q | T- and B-cell gene tests by cohort and source (Real and PBiSC). Colored points use the released DEG flag. The original selective gene annotations are omitted. |
 | 5 | r–t | Unpaired logFC correlations, fixed-rule DEG recall, and the independently recomputed Real-DEG ranking AUROCs for both generated sources. |
 | 6 | a, b | Case-cell abundance as percentages within the reported parent population for 14 sepsis and 13 COVID states. The display includes measured scores of zero. Undefined values remain absent. |
 | 6 | c, d | Localization counts are available. The UMAP display coordinates are required for the original overlays. |
@@ -69,7 +69,7 @@ python -m pip install 'scipy>=1.13,<2' 'statsmodels>=0.14,<1'
 python figures/build.py --figure 7 --companion-points --output-dir outputs/figure7-companion
 ~~~
 
-The strip x-jitter is deterministic. Shapes encode source, with diamonds for Real and circles for PBISC. Black bars indicate pooled medians. Severity uses WHO grade on each draw; mortality uses one last eligible draw per patient. The internal coefficient null is 0 for severity and 0.5 for mortality AUC. A higher mortality AUC means the feature tends to have a higher value among patients who died. Panel coverage and the inputs required for omitted artwork are listed in the table above.
+The strip x-jitter is deterministic. Shapes encode source, with diamonds for Real and circles for PBiSC. Black bars indicate pooled medians. Severity uses WHO grade on each draw; mortality uses one last eligible draw per patient. The internal coefficient null is 0 for severity and 0.5 for mortality AUC. A higher mortality AUC means the feature tends to have a higher value among patients who died. Panel coverage and the inputs required for omitted artwork are listed in the table above.
 
 ### Verify the build
 

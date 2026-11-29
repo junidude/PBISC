@@ -13,7 +13,7 @@ The panels come from the 1,048,576-cell selection pass re-ranked with the detect
 | baseline | logFC r | top-50 DEG | comp. L1 |
 |---|---:|---:|---:|
 | scSemiProfiler | 0.318 | 56 | 0.264 |
-| PBISC-VAE | 0.374 | 78 | 0.177 |
+| PBiSC-VAE | 0.374 | 78 | 0.177 |
 
 Source: `/home/sj_server_1/PBISC/immun-pbmc-fm/model_8_sparse_data_diffusion/analysis/floor01_benchmark_20260923/metrics/summary_tidy.csv`
 

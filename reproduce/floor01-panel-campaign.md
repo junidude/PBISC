@@ -38,7 +38,7 @@ the 6k checkpoint's panel.
 | 6k | **0.399** | **81** | 0.181 |
 | p15k | 0.344 | 62 | 0.297 |
 | scSemiProfiler | 0.318 | 56 | 0.264 |
-| PBISC-VAE | 0.374 | 78 | 0.177 |
+| PBiSC-VAE | 0.374 | 78 | 0.177 |
 
 Widening the panel to 15,114 genes does not help: p15k has the worst composition L1 of the three
 and loses the disease signal to 6k. 6k edges past the VAE baseline, but on the 1,006-gene axis
