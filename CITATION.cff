@@ -4,7 +4,7 @@ title: "PBiSC-Diffusion"
 type: software
 version: 0.1.0
 date-released: 2026-09-16
-license: MIT
+license: PolyForm-Noncommercial-1.0.0
 authors:
   - family-names: "Lee"
     given-names: "Seung Jun"

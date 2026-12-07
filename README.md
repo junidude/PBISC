@@ -96,4 +96,8 @@ python figures/build.py --figure all --output-dir outputs/figures
 
 The figure command works on CPU with public data. Its figure numbers are those of the data release of 23 November 2026. The [figure guide](figures/README.md) gives the corresponding manuscript figures and identifies which panels use released summary data and which require original coordinates or artwork.
 
+## License
+
+PBiSC is free for noncommercial use under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use requires a separate license; see [Licensing](docs/LICENSING.md).
+
 [Revisions for the submitted manuscript](releases/manuscript.json) · [Study release of 23 November](releases/study.json) · [Companion clinical analyses](https://github.com/paperhwi/PBISC_scRNAseq/tree/ca389cb46c151b17001404816b52343008471571) · [Software citation](CITATION.cff) · [Licensing](docs/LICENSING.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
