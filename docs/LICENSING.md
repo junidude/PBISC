@@ -4,7 +4,7 @@ The PBiSC code in this repository is released under the
 [PolyForm Noncommercial License 1.0.0](../LICENSE). You may use, change and
 share it for noncommercial purposes, as the license defines them. Commercial
 use requires a separate license; please contact the corresponding authors of
-the PBiSC manuscript. Commits up to `5f7037b` were released under the MIT License.
+the PBiSC manuscript.
 
 The denoiser and diffusion loop were adapted from an MIT-licensed project. Its
 notice is reproduced in [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
